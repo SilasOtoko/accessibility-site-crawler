@@ -1,0 +1,13 @@
+{
+  "name": "axe-site-auditor",
+  "version": "1.0.0",
+  "description": "Crawl a site and run axe-core accessibility checks, outputting results to CSV",
+  "main": "audit.js",
+  "scripts": {
+    "audit": "node audit.js"
+  },
+  "dependencies": {
+    "axe-core": "^4.9.1",
+    "playwright": "^1.44.0"
+  }
+}
